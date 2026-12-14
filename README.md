@@ -99,9 +99,10 @@ logger:
 ## Credits
 
 - Integration by [Matti Riemer](https://github.com/mattiri).
-- [Groly](https://github.com/peterthepeter/groly), the self-hosted app for
-  grocery lists and meal planning that this integration connects to, by
-  [peterthepeter](https://github.com/peterthepeter) (AGPL-3.0).
+- [Groly](https://github.com/peterthepeter/groly) itself — the self-hosted app for
+  grocery lists and meal planning that this integration connects to — was
+  developed by [peterthepeter](https://github.com/peterthepeter) and is released
+  under the AGPL-3.0 license.
 
 ## Disclaimer
 

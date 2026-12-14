@@ -103,9 +103,10 @@ logger:
 ## Danksagung
 
 - Integration von [Matti Riemer](https://github.com/mattiri).
-- [Groly](https://github.com/peterthepeter/groly), die selbst gehostete App für
-  Einkaufslisten und Meal-Planning, mit der diese Integration sich verbindet, von
-  [peterthepeter](https://github.com/peterthepeter) (AGPL-3.0).
+- [Groly](https://github.com/peterthepeter/groly) selbst – die selbst gehostete
+  App für Einkaufslisten und Meal-Planning, mit der diese Integration sich
+  verbindet – wurde von [peterthepeter](https://github.com/peterthepeter)
+  entwickelt und steht unter der Lizenz AGPL-3.0.
 
 ## Haftungsausschluss
 
