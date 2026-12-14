@@ -1,0 +1,17 @@
+{
+  "step": {
+    "user": {
+      "title": "Groly Konfiguration",
+      "data": {
+        "url": "Groly URL",
+        "username": "Benutzername",
+        "password": "Passwort"
+      }
+    }
+  },
+  "errors": {
+    "cannot_connect": "Keine Verbindung",
+    "invalid_auth": "Ungültige Anmeldedaten",
+    "unknown": "Unbekannter Fehler"
+  }
+}

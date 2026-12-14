@@ -1,0 +1,19 @@
+{
+  "domain": "groly",
+  "name": "Groly",
+  "codeowners": ["@mattiri"],
+  "config_flow": true,
+  "documentation": "https://github.com/mattiri/groly",
+  "homeassistant": {
+    "min_version": "2025.4.0"
+  },
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "loggers": ["groly"],
+  "quality_scale": "platinum",
+  "requirements": [],
+  "version": "1.0.0",
+  "icon": "icon.svg",
+  "issue_tracker": "https://github.com/mattiri/groly/issues",
+  "keywords": ["grocery", "shopping", "groly", "list"]
+}
