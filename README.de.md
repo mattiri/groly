@@ -2,11 +2,13 @@
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mattiri&repository=groly&category=integration)
 
-Bringe deine **Groly**-Einkaufslisten nach Home Assistant. Die Integration meldet
-sich mit deinem Groly-Konto an deinem Groly-Server an, zeigt jede Liste, auf die
-dein Konto Zugriff hat, als native **To-do-Liste** und hält beide Seiten synchron:
-Einträge, die du in Home Assistant hinzufügst, abhakst, umbenennst oder löschst,
-werden nach Groly zurückgeschrieben – und Änderungen in Groly erscheinen mit dem
+Bringe die Einkaufslisten von [Groly](https://github.com/peterthepeter/groly) –
+einer selbst gehosteten App für Einkaufslisten, Checklisten, Rezepte und
+Meal-Planning – nach Home Assistant. Die Integration meldet sich mit deinem
+Groly-Konto an deinem Groly-Server an, zeigt jede Liste, auf die dein Konto
+Zugriff hat, als native **To-do-Liste** und hält beide Seiten synchron: Einträge,
+die du in Home Assistant hinzufügst, abhakst, umbenennst oder löschst, werden
+nach Groly zurückgeschrieben – und Änderungen in Groly erscheinen mit dem
 nächsten Update in Home Assistant.
 
 ## Funktionen
@@ -27,8 +29,10 @@ nächsten Update in Home Assistant.
 
 ## Voraussetzungen
 
-- Eine laufende **Groly**-Instanz (selbst gehostet oder extern gehostet), die
-  Home Assistant erreichen kann, sowie ein Groly-Benutzerkonto.
+- Eine laufende **Groly**-Instanz ([peterthepeter/groly](https://github.com/peterthepeter/groly)),
+  die Home Assistant erreichen kann, sowie ein Groly-Benutzerkonto. Die
+  Integration nutzt dieselbe API wie die Groly-Weboberfläche – ein normales
+  Groly-Login genügt.
 - Home Assistant **2025.4** oder neuer (getestet mit 2026.12).
 
 ## Installation
@@ -99,6 +103,9 @@ logger:
 ## Danksagung
 
 - Integration von [Matti Riemer](https://github.com/mattiri).
+- [Groly](https://github.com/peterthepeter/groly), die selbst gehostete App für
+  Einkaufslisten und Meal-Planning, mit der diese Integration sich verbindet, von
+  [peterthepeter](https://github.com/peterthepeter) (AGPL-3.0).
 
 ## Haftungsausschluss
 

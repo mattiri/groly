@@ -2,11 +2,13 @@
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mattiri&repository=groly&category=integration)
 
-Bring your **Groly** shopping lists into Home Assistant. The integration signs in
-to your Groly server with your Groly account, shows every list your account can
-access as a native **To-do list** entity and keeps both sides in sync: items you
-add, check off, rename or remove in Home Assistant are written back to Groly,
-and changes made in Groly appear in Home Assistant with the next update.
+Bring the shopping lists of [Groly](https://github.com/peterthepeter/groly) — a
+self-hosted app for grocery lists, checklists, recipes and meal planning — into
+Home Assistant. The integration signs in to your Groly server with your Groly
+account, shows every list your account can access as a native **To-do list**
+entity and keeps both sides in sync: items you add, check off, rename or remove
+in Home Assistant are written back to Groly, and changes made in Groly appear in
+Home Assistant with the next update.
 
 ## Features
 
@@ -26,8 +28,10 @@ and changes made in Groly appear in Home Assistant with the next update.
 
 ## Requirements
 
-- A running **Groly** instance (self-hosted or hosted) that Home Assistant can
-  reach, and a Groly user account.
+- A running **Groly** instance ([peterthepeter/groly](https://github.com/peterthepeter/groly))
+  that Home Assistant can reach, and a Groly user account. The integration uses
+  the same API as the Groly web interface, so a regular Groly login is all you
+  need.
 - Home Assistant **2025.4** or newer (tested with 2026.12).
 
 ## Installation
@@ -95,6 +99,9 @@ logger:
 ## Credits
 
 - Integration by [Matti Riemer](https://github.com/mattiri).
+- [Groly](https://github.com/peterthepeter/groly), the self-hosted app for
+  grocery lists and meal planning that this integration connects to, by
+  [peterthepeter](https://github.com/peterthepeter) (AGPL-3.0).
 
 ## Disclaimer
 
